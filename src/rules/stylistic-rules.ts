@@ -68,7 +68,7 @@ const rules = {
   '@stylistic/jsx-quotes': ['error', 'prefer-double'],
   '@stylistic/jsx-self-closing-comp': 'error',
   '@stylistic/jsx-shorthand-boolean': 'error',
-  '@stylistic/jsx-shorthand-fragment': 'error',
+  '@stylistic/jsx-shorthand-fragment': 'off',
   '@stylistic/jsx-tag-spacing': ['error', { beforeClosing: 'never' }],
   '@stylistic/jsx-wrap-multilines': 'error',
   '@stylistic/key-spacing': [
