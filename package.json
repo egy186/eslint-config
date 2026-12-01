@@ -1,6 +1,6 @@
 {
   "name": "@egy186/eslint-config",
-  "version": "5.3.1",
+  "version": "5.4.0",
   "description": "Eslint shareable config",
   "keywords": [
     "eslint",
