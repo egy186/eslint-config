@@ -46,6 +46,7 @@ const rules = {
   'import-x/no-rename-default': 'off',
   'import-x/no-restricted-paths': 'off',
   'import-x/no-self-import': 'error',
+  'import-x/no-self-package-import': 'error',
   'import-x/no-unassigned-import': 'error',
   'import-x/no-unresolved': 'error',
   // No-op on ESLint 10
